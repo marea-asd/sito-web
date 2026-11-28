@@ -52,7 +52,10 @@ export const footerData = {
       ],
     },
   ],
-  secondaryLinks: [{ text: 'Informativa privacy', href: 'https://www.iubenda.com/privacy-policy/64525115' }],
+  secondaryLinks: [
+    { text: 'Informativa privacy', href: 'https://www.iubenda.com/privacy-policy/64525115' },
+    { text: 'Cookie policy', href: 'https://www.iubenda.com/privacy-policy/64525115/cookie-policy' },
+  ],
   socialLinks: [
     {
       ariaLabel: 'Facebook',
